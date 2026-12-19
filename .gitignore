@@ -1,0 +1,7 @@
+# Secrets never belong in this repository: the entry ships only its code.
+makefun-keypair.json
+*.keypair.json
+credentials
+.makefun/credentials
+transcripts.tar.gz
+__pycache__/
